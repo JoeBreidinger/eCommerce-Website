@@ -1,0 +1,22 @@
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: blue;
+  color: white;
+  font-size: 14pt;
+  /* text-decoration: none; */
+}
+a {
+  text-decoration: none;
+}
+footer h4 {
+  font-weight: 900;
+  font-size: 20pt;
+  padding: 0.1rem;
+  margin: 0.25rem;
+  border-bottom: 2px solid white;
+}
+footer ul {
+  padding: 0.5rem 1rem;
+  margin: 2rem;
+}

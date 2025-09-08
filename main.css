@@ -1,0 +1,43 @@
+.searchbar {
+  display: flex;
+  width: 100vw;
+  justify-content: space-between;
+  align-items: center;
+}
+.financing {
+  margin: 2rem;
+  padding: 1rem;
+}
+
+.sidebar {
+  margin: 0;
+  padding: 1rem;
+}
+.sidebar li {
+  background-color: blue;
+  color: white;
+  padding: 0.25rem;
+  margin: 0.25rem;
+}
+
+.product {
+  display: grid;
+  grid-template: repeat(4, 1fr), repeat(4, 1fr);
+}
+.panel * {
+  margin: 0;
+}
+.panel {
+  width: 15%;
+  height: 20%;
+  padding: 0;
+  margin: 1rem;
+}
+.panel img {
+  width: 100%;
+  height: auto;
+}
+.panel h3 {
+  background-color: blue;
+  color: white;
+}
