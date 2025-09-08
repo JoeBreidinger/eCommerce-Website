@@ -7,6 +7,10 @@
     <link rel="stylesheet" href="./navbar.css" />
     <link rel="stylesheet" href="./main.css" />
     <link rel="stylesheet" href="./footer.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
     <title>Shop Qwirty!</title>
   </head>
   <!-- Main page -->
@@ -29,72 +33,92 @@
       </nav>
     </header>
 
-    <heading class="searchbar">
-      <h1 class="logo">Qwirty</h1>
-      <input
-        type="text"
-        name="search"
-        placeholder="Search for..."
-        class="search"
-      />
-      <button class="financing"><a href="#">0% Financing 24 Months!</a></button>
-    </heading>
+    <!-- -->
     <main>
-      <aside class="sidebar">
-        <ul class="departments">
-          <li><a href="#">CLOTHING & SHOES</a></li>
-          <li><a href="#">ELECTRONICS</a></li>
-          <li><a href="#">BOOKS</a></li>
-          <li><a href="#">FOOD & DRINKS</a></li>
-          <li><a href="#">APPLIANCES</a></li>
-          <li><a href="#">SPORTS & OUTDOOR</a></li>
-          <li><a href="#">TOYS & BABY</a></li>
-          <li><a href="#">GARDEN</a></li>
-        </ul>
-      </aside>
-      <section class="product">
-        <div class="panel">
-          <h3>Product Name</h3>
-          <img src="assets/product-image-x.jpg" alt="product image" />
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            consequatur obcaecati fuga, ab aspernatur aperiam!
-          </p>
-        </div>
-        <div class="panel">
-          <h3>Product Name</h3>
-          <img src="assets/product-image-x.jpg" alt="product image" />
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            consequatur obcaecati fuga, ab aspernatur aperiam!
-          </p>
-        </div>
-        <div class="panel">
-          <h3>Product Name</h3>
-          <img src="assets/product-image-x.jpg" alt="product image" />
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            consequatur obcaecati fuga, ab aspernatur aperiam!
-          </p>
-        </div>
-        <div class="panel">
-          <h3>Product Name</h3>
-          <img src="assets/product-image-x.jpg" alt="product image" />
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            consequatur obcaecati fuga, ab aspernatur aperiam!
-          </p>
-        </div>
-        <div class="panel">
-          <h3>Product Name</h3>
-          <img src="assets/product-image-x.jpg" alt="product image" />
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos
-            consequatur obcaecati fuga, ab aspernatur aperiam!
-          </p>
-        </div>
-      </section>
+      <div class="searchbar">
+        <h1 class="logo">Qwirty</h1>
+        <form>
+          <input
+            type="text"
+            name="search"
+            placeholder="Search for..."
+            class="search"
+          />
+          <button type="submit" class="searchbutton">
+            <span class="material-symbols-outlined">Search</span>
+          </button>
+        </form>
+        <button class="financing">
+          <a href="#">0% Financing 24 Months!</a>
+        </button>
+        <!-- -->
+      </div>
+      <div class="main-panel">
+        <aside class="sidebar">
+          <ul class="departments">
+            <li><a href="#">CLOTHING & SHOES</a></li>
+            <li><a href="#">ELECTRONICS</a></li>
+            <li><a href="#">BOOKS</a></li>
+            <li><a href="#">FOOD & DRINKS</a></li>
+            <li><a href="#">APPLIANCES</a></li>
+            <li><a href="#">SPORTS & OUTDOOR</a></li>
+            <li><a href="#">TOYS & BABY</a></li>
+            <li><a href="#">GARDEN</a></li>
+          </ul>
+        </aside>
+        <section class="product">
+          <div class="panel">
+            <h3>Product Name</h3>
+            <img src="assets/product-image-x.jpg" alt="product image" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Dignissimos consequatur obcaecati fuga, ab aspernatur aperiam!
+            </p>
+            <div class="pricetag">
+              <p>$19.99</p>
+              <span class="material-symbols-outlined">Add</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Product Name</h3>
+            <img src="assets/product-image-x.jpg" alt="product image" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Dignissimos consequatur obcaecati fuga, ab aspernatur aperiam!
+            </p>
+            <div class="pricetag">
+              <p>$19.99</p>
+              <span class="material-symbols-outlined">Add</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Product Name</h3>
+            <img src="assets/product-image-x.jpg" alt="product image" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Dignissimos consequatur obcaecati fuga, ab aspernatur aperiam!
+            </p>
+            <div class="pricetag">
+              <p>$19.99</p>
+              <span class="material-symbols-outlined">Add</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Product Name</h3>
+            <img src="assets/product-image-x.jpg" alt="product image" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Dignissimos consequatur obcaecati fuga, ab aspernatur aperiam!
+            </p>
+            <div class="pricetag">
+              <p>$19.99</p>
+              <span class="material-symbols-outlined">Add</span>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
+    <!-- -->
 
     <footer>
       <ul class="customer-care">
@@ -121,4 +145,5 @@
       </ul>
     </footer>
   </body>
+  <!-- Main page-->
 </html>

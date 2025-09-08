@@ -1,7 +1,7 @@
 footer {
   display: flex;
   justify-content: center;
-  background-color: blue;
+  background-color: navy;
   color: white;
   font-size: 14pt;
   /* text-decoration: none; */
@@ -9,6 +9,7 @@ footer {
 a {
   text-decoration: none;
 }
+
 footer h4 {
   font-weight: 900;
   font-size: 20pt;

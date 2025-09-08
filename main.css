@@ -1,35 +1,68 @@
+/* SEARCHBAR */
 .searchbar {
   display: flex;
-  width: 100vw;
   justify-content: space-between;
   align-items: center;
 }
-.financing {
-  margin: 2rem;
-  padding: 1rem;
+
+.logo {
+  font-weight: 500;
+  color: navy;
 }
 
+.searchbar form {
+  display: flex;
+  justify-content: center;
+  width: 90%;
+}
+.searchbar input {
+  width: 40%;
+  margin: 0;
+}
+.searchbutton {
+  margin: 0;
+  background-color: navy;
+  color: white;
+}
+.searchbutton:hover {
+  background-color: skyblue;
+}
+
+.financing {
+  padding: 0.5rem 0.1rem;
+  background-color: crimson;
+}
+.financing:hover {
+  background-color: red;
+}
+
+/* SIDEBAR */
 .sidebar {
   margin: 0;
-  padding: 1rem;
 }
 .sidebar li {
-  background-color: blue;
+  background-color: navy;
   color: white;
   padding: 0.25rem;
   margin: 0.25rem;
 }
+.sidebar li:hover {
+  background-color: skyblue;
+  color: white;
+}
 
+/* MAINPANEL */
+.main-panel {
+  display: flex;
+}
 .product {
   display: grid;
-  grid-template: repeat(4, 1fr), repeat(4, 1fr);
+  grid-template: repeat(4, 1fr) / repeat(4, 1fr);
 }
 .panel * {
   margin: 0;
 }
 .panel {
-  width: 15%;
-  height: 20%;
   padding: 0;
   margin: 1rem;
 }
@@ -38,6 +71,22 @@
   height: auto;
 }
 .panel h3 {
-  background-color: blue;
+  background-color: navy;
   color: white;
+  padding: 5%;
+}
+.pricetag {
+  box-sizing: content-box;
+  display: flex;
+  justify-content: space-between;
+  background-color: navy;
+  color: white;
+  padding: 5%;
+}
+.pricetag span {
+  padding: 1%;
+  background-color: skyblue;
+}
+.pricetag span:hover {
+  background-color: navy;
 }
